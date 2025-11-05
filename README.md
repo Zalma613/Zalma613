@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @Zalma613
-- 👀 I’m interested in programming
-- 🌱 I’m currently learning in BMSZC //Zipernowsky//
+- 👀 I’m interested in networking
+- 🌱 I’m currently learning in University of Pécs Faculty of Engineering and Information Technology
 - 📫 How to reach me Discord: Zalma#7818
