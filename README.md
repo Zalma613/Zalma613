@@ -5,11 +5,28 @@ Building **local-first**, automated tools for scientific research and everyday e
 
 ---
 
-### Projects
-- **[MouseKinetics Studio](https://github.com/Zalma613/MouseKinetics-Studio)** — Local-first workstation for automated rodent behavioral analysis
-- **[MouseAnalyzer PRO](https://github.com/Zalma613/mouseanalyzer)** — Automated kinematic & behavioral tracking engine
-- **[Ladder Replay Studio](https://github.com/Zalma613/ladderreplaystudio)** — 2D digital-twin replay & telemetry studio
-- **[MouseComparator PRO](https://github.com/Zalma613/mousecomperator)** — Cohort & run comparison workstation
+### Featured Project
+
+<div align="center">
+  <a href="https://github.com/Zalma613/MouseKinetics-Studio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_light.png">
+      <img alt="MouseKinetics Studio" src="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_light.png" width="380">
+    </picture>
+  </a>
+
+  <p>Local-first workstation for automated rodent behavioral experiments — capture, calibration, GPU AI analysis, review & statistics.</p>
+
+  <p>
+    <sub>
+      Related tools:
+      <a href="https://github.com/Zalma613/mouseanalyzer">MouseAnalyzer PRO</a> ·
+      <a href="https://github.com/Zalma613/ladderreplaystudio">Ladder Replay Studio</a> ·
+      <a href="https://github.com/Zalma613/mousecomperator">MouseComparator PRO</a>
+    </sub>
+  </p>
+</div>
 
 ---
 
