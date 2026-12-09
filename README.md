@@ -12,7 +12,7 @@ Building **local-first**, automated tools for scientific research and everyday e
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_dark.png">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_light.png">
-      <img alt="MouseKinetics Studio" src="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_light.png" width="380">
+      <img alt="MouseKinetics Studio" src="https://raw.githubusercontent.com/Zalma613/MouseKinetics-Studio/main/mousekinetics/assets/logo/mousekinetics_logo_light.svg" width="380">
     </picture>
   </a>
 
